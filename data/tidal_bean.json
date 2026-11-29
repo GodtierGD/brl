@@ -3,10 +3,25 @@
 	"name": "Tidal Bean",
 	"description": "Beans",
 	"author": "bean1e",
-	"creators": ["bean1e"],
+	"creators": [
+		"bean1e"
+	],
 	"verifier": "zBean1e",
 	"verification": "https://youtu.be/AU8cgirzqow",
 	"percentToQualify": 100,
 	"password": "#489",
-	"records" : []
+	"records": [
+		{
+			"user": "ChefLimeTheCowboy",
+			"link": "https://youtu.be/Yctvwa5bR1c",
+			"percent": 100,
+			"hz": 360
+		},
+		{
+			"user": "DamidoGD",
+			"link": "https://youtu.be/Cbca1j4qSFs",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }
