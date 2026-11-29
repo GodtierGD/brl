@@ -3,10 +3,19 @@
 	"name": "Easy Circles",
 	"description": "",
 	"author": "alex 148",
-	"creators": ["adas 2812"],
+	"creators": [
+		"adas 2812"
+	],
 	"verifier": "alex 148",
 	"verification": "https://youtu.be/6KcaPOl3vf4?si=tBcAHcApSrgzV_gC",
 	"percentToQualify": 100,
 	"password": "#387",
-	"records" : []
+	"records": [
+		{
+			"user": "bean1e",
+			"link": "https://youtu.be/f23ViY2o23g",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }
