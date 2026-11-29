@@ -235,6 +235,12 @@
 			"percent": 100,
 			"hz": 360,
 			"mobile": true
+		},
+		{
+			"user": "alex 148",
+			"link": "https://youtu.be/uSMaib7BtuM?t=45&si=rsBkWVN3d7L2GFTJ",
+			"percent": 100,
+			"hz": 360
 		}
 	]
 }
