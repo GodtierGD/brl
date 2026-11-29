@@ -3,10 +3,19 @@
 	"name": "tidal mustard",
 	"description": "",
 	"author": "wpoop67",
-	"creators": ["wpoop67"],
+	"creators": [
+		"wpoop67"
+	],
 	"verifier": "wpoop67",
 	"verification": "https://youtu.be/JGI1ygxj684",
 	"percentToQualify": 100,
 	"password": "#489",
-	"records" : []
+	"records": [
+		{
+			"user": "bean1e",
+			"link": "https://youtu.be/seaXXVZYigk",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }
