@@ -16,6 +16,13 @@
 			"link": "https://youtu.be/f23ViY2o23g",
 			"percent": 100,
 			"hz": 360
+		},
+		{
+			"user": "JorgeDash14",
+			"link": "https://m.youtube.com/watch?v=sboF7E2dp_I",
+			"percent": 100,
+			"hz": 360,
+			"mobile": true
 		}
 	]
 }
