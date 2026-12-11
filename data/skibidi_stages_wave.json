@@ -11,5 +11,11 @@
 	"percentToQualify": 100,
 	"password": "#377",
 	"records": [
+		{
+			"user": "DamidoGD",
+			"link": "https://youtu.be/E9WT5AL0rP8",
+			"percent": 100,
+			"hz": 360
+		}
 	]
 }
