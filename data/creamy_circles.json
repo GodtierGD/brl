@@ -10,5 +10,11 @@
 	"percentToQualify": 100,
 	"password": "N/A",
 	"records": [
+		{
+			"user": "camy",
+			"link": "https://youtu.be/__WmIm7eh-c?si=KVHGWYlIiTKC_p9V",
+			"percent": 100,
+			"hz": 360
+		}
 	]
 }
