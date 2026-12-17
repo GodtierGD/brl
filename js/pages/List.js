@@ -104,81 +104,101 @@ export default {
                             </li>
                         </ol>
                     </template>
-                    <h3>Submission Requirements</h3>
+                    <h3>Completion & Verification Requirements</h3>
                     <p>
-                        Completion MUST have clicks, which should be audible throughout the whole Completion/ Verification.
+                        All completions and verifications must include audible clicks throughout the entire successful completion attempt. Clicks must be clearly audible and reasonably consistent in volume.
                     </p>
                     <p>
-                        Completion MUST have at least one death before the completion attempt. If it is on the first attempt and obviously shown that apon entering the level then it is exempt from this rule.
+                        At least one death must occur before the successful completion attempt. This rule does not apply if the player completes the level on their first attempt and the recording clearly shows that they entered the level for the first time.
                     </p>
                     <p>
-                        Completions or Verifications MUST be uploaded in the format of a youtube video. If it is a top 20 it must have a raw version of the completion attempt attached to the video.
+                        All completions and verifications must be uploaded as YouTube videos. For Top 20 levels, the raw recording of the successful completion attempt must also be attached to the video.
                     </p>
                     <p>
-                        If on mobile, you MUST show taps on screen alongside audible clicks that are consistent enough in volume. No clickbots allowed.
+                        Mobile players must show their taps on-screen alongside audible clicks. Tap indicators must be visible, and the audio must be clear and consistent.
                     </p>
                     <p>
-                        Cheat indicator is REQUIRED if a modmenu with the feature is being used, otherwise it is YOUR responsibility to mention the modmenu used within your completion or the hacks used.
+                        The use of clickbots or any automated clicking tools is strictly prohibited.
                     </p>
                     <p>
-                        NO Noclip Accuracy. NO Physics Bypass. CBF is allowed on the circumstance that it is mentioned in the video or description of the video of the completion or verification.
+                        If your mod menu provides a cheat indicator, it is mandatory to enable it. If no cheat indicator is available, you must clearly disclose the mod menu used and any hacks enabled in either the video or its description.
                     </p>
                     <p>
-                        Please show the attempt count in the level stats menu before ending recording.
+                        Noclip Accuracy and Physics Bypass are strictly prohibited.
                     </p>
                     <p>
-                        Once a level falls into the Legacy List, we will no longer accept records for said level.
-                    </p>
-                    <h3>Level Rules</h3>
-                    <p>
-                        JOIN THE DISCORD TO SUBMIT LEVELS TO THE LIST (VERIFICATIONS)
+                        The use of click sound mods or modifications that alter the audible clicking sounds is strictly prohibited. All click audio must accurately represent the player's actual inputs.
                     </p>
                     <p>
-                        MUST contain brainrot artwork, themes or sounds. Can also be the following: "femboy", "memes" or "dad jokes" etx.
+                        Before ending your recording, you must open the level statistics menu and clearly show your total attempt count.
                     </p>
                     <p>
-                        For a level to place it must be harder than the level placed at #250. We will not be accepting any levels that are easier than the top 250.
+                        When verifying a level, the verifier MUST show the entire process of uploading the level, from beginning to completion, without any cuts in the footage.
+                    </p>
+
+                    <h3>Level Submission Requirements</h3>
+                    <p>
+                        You must join the official BRL Discord server to submit levels for verification and potential placement on the list. The BRL is a community-specific level list, and its rules and rankings apply exclusively to levels submitted to and accepted by this community.
                     </p>
                     <p>
-                        Level MUST be at least 31 seconds long. No shorter. If It is shorter than 31 seconds or "Medium" length it will not be accepted on the list.
+                        Every submitted level must contain at least one recognisable theme: Brainrot artwork, themes or sounds; femboy-related content; memes; or dad jokes.
                     </p>
                     <p>
-                        Copying levels outside the list is NOT permitted, we wish for originality. You may however remake already existing levels BUT AGAIN do not directly copy an already existing level. Only copy other levels UNDER THE PERMISSION of it's creator(s), make sure to CREDIT them aswell.
+                        Levels must be at least 31 seconds long. Levels shorter than 31 seconds will not be accepted.
                     </p>
                     <p>
-                        Layouts will NOT be accepted onto the list. Please put some effort into the decoration. It doesn't have to be amazing or anything just fill in the blocks and make structures please.
+                        Directly copying levels from outside the BRL is prohibited. Remakes of existing levels are permitted provided they are sufficiently original and do not directly replicate the original. Copying another creator's level is only permitted with their explicit permission, and proper credit must be given.
                     </p>
                     <p>
-                        Secret ways or altered routes will NOT be allowed on the list. Please complete the level in the intended route and patch every secret way.
+                        Layout-only submissions will not be accepted. Levels must include decorations, structures, and sufficient effort in their overall presentation. Decoration does not need to be extraordinary, but the level should look reasonably finished and presentable.
                     </p>
                     <p>
-                        If you're using an LDM/ULDM of a level it must be approved by a moderator first. Please be sure that the copy is OK by making sure with our staff.
+                        Secret paths, hidden shortcuts, and altered routes are not permitted. Players must complete the level through its intended route, and all unintended shortcuts must be patched.
                     </p>
                     <p>
-                        CANNOT BE FULLY SPAM BASED, uncontrolled cap is 20 - 22, controlled cap is 10 - 13. We don't wish for this to be a spam challenge list.
+                        Any Low Detail Mode (LDM) or Ultra Low Detail Mode (ULDM) version must receive moderator approval before being used for a submission. Contact the staff to confirm that your version is acceptable.
                     </p>
                     <p>
-                        If the level has a non-newgrounds song (nong), then the youtube video MUST include a download link for the nong song.
+                        Levels must not be entirely spam-based. The BRL does not enforce a fixed clicks-per-second (CPS) limit. However, click speed and spam sections will be reviewed during level evaluation. If the CPS requirements or gameplay are considered excessively demanding or unreasonable, the level may be rejected at the moderators' discretion. This is intended to prevent the BRL from becoming an entirely spam-focused challenge list while still allowing creative and challenging gameplay.
                     </p>
                     <p>
-                        Avoid extremely difficult chokepoints and attempt to somewhat balance the level. Yes you can make it ass but not too ass basically.
+                        If your level uses a song that is not hosted on Newgrounds (NONG), your YouTube completion or verification video must include a download link to the song.
                     </p>
                     <p>
-                        Avoid making images with over 500 objects in the geometrize mod, it causes levels to get removed off of the servers and breaks ids.
+                        Avoid excessively difficult chokepoints and try to maintain a reasonable level of difficulty throughout the level. The level can be challenging, but its gameplay should not be unnecessarily frustrating or unbalanced.
                     </p>
                     <p>
-                        Levels have to be LISTED to be placed. UNLISTED levels will NOT be placed on the brl.
+                        Images created using the Geometrize mod must not exceed 500 objects. Excessively large images can cause server issues and break level IDs, potentially resulting in level removal.
                     </p>
                     <p>
-                        Maximum level length: 28 minutes. No auto levels.
+                        A level must be officially listed to qualify for placement on the BRL. Unlisted levels will not receive a ranking.
                     </p>
                     <p>
-                        STRICTLY NO RANDOM TRIGGERS. No Triple or Quad Clicks allowed, and obviously NOTHING HIGHER.
+                        Levels must not exceed 28 minutes in length. Auto levels are strictly prohibited.
                     </p>
                     <p>
-                        STRICTLY NO NSFW. You may make suggestive jokes AT MOST.
+                        The use of Random Triggers is strictly prohibited.
                     </p>
                     <p>
+                        Triple clicks, quadruple clicks, and any higher click combinations are strictly prohibited. Double clicks are permitted.
+                    </p>
+                    <p>
+                        NSFW content is strictly prohibited. Suggestive jokes are allowed, but must remain within reasonable limits.
+                    </p>
+
+                    <h3>General Fairness & Conduct</h3>
+                    <p>
+                        All submissions must follow the rules and requirements outlined above. Moderators reserve the right to review and reject any completion, verification, or level submission that violates these guidelines.
+                    </p>
+                    <p>
+                        If you are unsure whether a level, mod, recording, or gameplay mechanic is allowed, contact the staff before submitting.
+                    </p>
+                    <p>
+                        Attempting to bypass these rules, conceal prohibited modifications, or misrepresent a completion may result in disqualification.
+                    </p>
+                    <p>
+                        The Brainrot List is intended to provide a fair, original, and challenging ranking environment for levels created within its community. Our goal is to encourage creativity, originality, and challenging gameplay while keeping the Brainrot theme at the heart of every submission.
+                    </p>
                 </div>
             </div>
         </main>
