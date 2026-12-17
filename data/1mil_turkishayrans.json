@@ -1,32 +1,14 @@
 {
-	"id": 109661607,
-	"name": "1MIL TURKISHAYRANS",
-	"author": "PdophileGaming",
+	"id": 999999,
+	"name": "Test Level",
+	"author": "TestCreator",
 	"creators": [
-		"PdophileGaming"
+		"TestCreator"
 	],
-	"verifier": "shafikdabest",
+	"verifier": "TestVerifier",
 	"verification": "https://youtu.be/yO-eEOiKjeo?si=8tvPokoexGuA5-9V",
 	"percentToQualify": 100,
 	"password": "N/A",
 	"records": [
-		{
-			"user": "lemonsliice",
-			"link": "https://youtu.be/mRT38y7EYwc",
-			"percent": 100,
-			"hz": 360
-		},
-		{
-			"user": "LiamLovesCatz",
-			"link": "https://www.youtube.com/watch?v=UntUFCanvxo",
-			"percent": 100,
-			"hz": 360
-		},
-		{
-			"user": "Kman333",
-			"link": "https://www.youtube.com/watch?v=QucTaobFPKs",
-			"percent": 100,
-			"hz": 360
-		}
 	]
 }
