@@ -3,10 +3,19 @@
 	"name": "Sahurscapes",
 	"description": "",
 	"author": "Himothy144",
-	"creators": ["AFive"],
+	"creators": [
+		"AFive"
+	],
 	"verifier": "flick",
 	"verification": "https://youtu.be/jVvZWkToeHE",
 	"percentToQualify": 100,
 	"password": "#1",
-	"records" : []
+	"records": [
+		{
+			"user": "ßßus",
+			"link": "https://www.youtube.com/watch?v=jTgk0BrFsqA",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }
