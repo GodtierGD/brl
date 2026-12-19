@@ -14011,5 +14011,14 @@
 		"from_rank": null,
 		"above": "goon_shoe_adventures",
 		"below": null
+	},
+	{
+		"date": 1797681881,
+		"action": "placed",
+		"name": "larpcd_level",
+		"to_rank": 2,
+		"from_rank": null,
+		"above": "goon_shoe_adventures",
+		"below": "sahurscapes"
 	}
 ]
