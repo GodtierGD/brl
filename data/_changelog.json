@@ -14002,5 +14002,14 @@
 		"from_rank": null,
 		"above": "godtier_never_clear",
 		"below": null
+	},
+	{
+		"date": 1797642496,
+		"action": "placed",
+		"name": "sahurscapes",
+		"to_rank": 1,
+		"from_rank": null,
+		"above": "goon_shoe_adventures",
+		"below": null
 	}
 ]
