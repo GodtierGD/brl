@@ -3,10 +3,20 @@
 	"name": "LARPCD level",
 	"description": "",
 	"author": "ßßus",
-	"creators": ["ßßus"," Afive"],
+	"creators": [
+		"ßßus",
+		" Afive"
+	],
 	"verifier": "ßßus",
 	"verification": "https://www.youtube.com/watch?v=BDMQ2TAXiyQ",
 	"percentToQualify": 100,
 	"password": "#2",
-	"records" : []
+	"records": [
+		{
+			"user": "Kanye Lamar",
+			"link": "https://youtu.be/EUUUrekq_PA",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }

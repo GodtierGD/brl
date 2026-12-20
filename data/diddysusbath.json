@@ -65,6 +65,19 @@
 			"link": "https://medal.tv/games/geometry-dash/clips/1BM61ZNgUpNB3OQjvHD?invite=cr-MSx2bkIsNzkwOTI0Nzc0",
 			"percent": 100,
 			"hz": 360
+		},
+		{
+			"user": "Kanye Lamar",
+			"link": "https://youtu.be/EUUUrekq_PA",
+			"percent": 100,
+			"hz": 360
+		},
+		{
+			"user": "shimeji",
+			"link": "https://youtu.be/owRyA1R7Q6U?is=St837u3RPciKKlk_",
+			"percent": 100,
+			"hz": 360,
+			"mobile": true
 		}
 	]
 }

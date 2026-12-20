@@ -31,6 +31,12 @@
 			"link": "https://www.youtube.com/watch?v=Nc_Z_ok_mYE",
 			"percent": 100,
 			"hz": 360
+		},
+		{
+			"user": "Kanye Lamar",
+			"link": "https://youtu.be/EUUUrekq_PA",
+			"percent": 100,
+			"hz": 360
 		}
 	]
 }
