@@ -84,6 +84,13 @@
 			"link": "https://youtu.be/40XzvYwXQQI",
 			"percent": 100,
 			"hz": 360
+		},
+		{
+			"user": "Viper",
+			"link": "https://youtu.be/_dptXucWHCg?si=xkdsWusCP2F-AiCd",
+			"percent": 100,
+			"hz": 360,
+			"mobile": true
 		}
 	]
 }
