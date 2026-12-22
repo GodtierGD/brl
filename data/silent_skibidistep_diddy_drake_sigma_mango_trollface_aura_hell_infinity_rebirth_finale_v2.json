@@ -3,10 +3,19 @@
 	"name": "Silent SkibidiStep Diddy Drake Sigma Mango Trollface Aura Hell Infinity Rebirth Finale v2",
 	"description": "",
 	"author": "alex 148",
-	"creators": ["alex 148"],
+	"creators": [
+		"alex 148"
+	],
 	"verifier": "ßßus",
 	"verification": "https://www.youtube.com/watch?v=-K3GQ3whSuA",
 	"percentToQualify": 100,
 	"password": "#1",
-	"records" : []
+	"records": [
+		{
+			"user": "camy",
+			"link": "https://youtu.be/Gw5lQA3f4uI?si=fQHS5axYPGhihpeC",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }
