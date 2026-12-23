@@ -103,6 +103,13 @@
 			"link": "https://www.youtube.com/watch?v=HuoioODocGg",
 			"percent": 100,
 			"hz": 360
+		},
+		{
+			"user": "adas281",
+			"link": "https://youtu.be/1iVrznSD7Gk?si=AisRjzCmlDOlU6P5",
+			"percent": 100,
+			"hz": 360,
+			"mobile": true
 		}
 	]
 }
