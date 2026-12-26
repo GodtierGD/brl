@@ -14074,5 +14074,14 @@
 		"from_rank": null,
 		"above": "larpcd_level",
 		"below": "skibidiest_level_dx"
+	},
+	{
+		"date": 1798268260,
+		"action": "placed",
+		"name": "unnerfed_folk_valley",
+		"to_rank": 3,
+		"from_rank": null,
+		"above": "kingdom_of_grimace",
+		"below": "touch_me_circles"
 	}
 ]
