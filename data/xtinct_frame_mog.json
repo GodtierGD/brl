@@ -3,10 +3,19 @@
 	"name": "Xtinct Frame Mog",
 	"description": "",
 	"author": "GlungusTheCat77",
-	"creators": ["GlungusTheCat77"],
+	"creators": [
+		"GlungusTheCat77"
+	],
 	"verifier": "GlungusTheCat77",
 	"verification": "https://youtu.be/oCC0EIZ3QOM",
 	"percentToQualify": 100,
 	"password": "#11",
-	"records" : []
+	"records": [
+		{
+			"user": "ivankof",
+			"link": "https://youtu.be/tMGU5HZi1Mg",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }

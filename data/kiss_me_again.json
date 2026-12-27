@@ -3,10 +3,19 @@
 	"name": "kiss me again",
 	"description": "",
 	"author": "MeXeZ",
-	"creators": ["MeXeZ"],
+	"creators": [
+		"MeXeZ"
+	],
 	"verifier": "MeXeZ",
 	"verification": "https://youtu.be/0jsmlYYs-ps",
 	"percentToQualify": 100,
 	"password": "#9",
-	"records" : []
+	"records": [
+		{
+			"user": "ivankof",
+			"link": "https://youtu.be/bZ6gn3gLBes",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }
