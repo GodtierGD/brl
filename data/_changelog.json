@@ -14101,5 +14101,14 @@
 		"from_rank": null,
 		"above": "goon_shoe_adventures",
 		"below": "skibidi_sigma_fein"
+	},
+	{
+		"date": 1798387788,
+		"action": "placed",
+		"name": "xtinct_frame_mog",
+		"to_rank": 11,
+		"from_rank": null,
+		"above": "godtier_never_clear",
+		"below": "goon_shoe_adventures"
 	}
 ]
