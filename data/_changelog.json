@@ -14092,5 +14092,14 @@
 		"from_rank": null,
 		"above": "goon_shoe_adventures",
 		"below": "larpcd_level"
+	},
+	{
+		"date": 1798362393,
+		"action": "placed",
+		"name": "kiss_me_again",
+		"to_rank": 9,
+		"from_rank": null,
+		"above": "goon_shoe_adventures",
+		"below": "skibidi_sigma_fein"
 	}
 ]
