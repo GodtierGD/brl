@@ -14110,5 +14110,14 @@
 		"from_rank": null,
 		"above": "godtier_never_clear",
 		"below": "goon_shoe_adventures"
+	},
+	{
+		"date": 1798554521,
+		"action": "placed",
+		"name": "blue_giga_barthouse",
+		"to_rank": 2,
+		"from_rank": null,
+		"above": "touch_me_circles",
+		"below": "silent_skibidistep_diddy_drake_sigma_mango_trollface_aura_hell_infinity_rebirth_finale_v2"
 	}
 ]
