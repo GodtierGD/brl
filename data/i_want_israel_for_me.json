@@ -3,10 +3,19 @@
 	"name": "i want israel for me",
 	"description": "",
 	"author": "mirekkkkkk",
-	"creators": ["mirek"],
+	"creators": [
+		"mirek"
+	],
 	"verifier": "mirek",
 	"verification": "https://youtu.be/4MQdDUZMrkY",
 	"percentToQualify": 100,
 	"password": "#8",
-	"records" : []
+	"records": [
+		{
+			"user": "DamidoGD",
+			"link": "https://youtu.be/i6HGf8apnKA",
+			"percent": 100,
+			"hz": 360
+		}
+	]
 }
