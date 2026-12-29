@@ -14128,5 +14128,14 @@
 		"from_rank": null,
 		"above": "larpcd_level",
 		"below": "sahurscapes"
+	},
+	{
+		"date": 1798555031,
+		"action": "placed",
+		"name": "skibidi_sussy_level",
+		"to_rank": 8,
+		"from_rank": null,
+		"above": "i_want_israel_for_me",
+		"below": "sahurscapes"
 	}
 ]
