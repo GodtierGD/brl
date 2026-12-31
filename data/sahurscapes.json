@@ -22,6 +22,12 @@
 			"link": "http://youtube.com/watch?v=WLNnCPR3oDQ",
 			"percent": 100,
 			"hz": 360
+		},
+		{
+			"user": "mirek",
+			"link": "https://youtu.be/FEEdxvYBxBY",
+			"percent": 100,
+			"hz": 360
 		}
 	]
 }
