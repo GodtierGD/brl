@@ -14146,5 +14146,14 @@
 		"from_rank": null,
 		"above": "godtier_never_clear",
 		"below": "xtinct_frame_mog"
+	},
+	{
+		"date": 1798893823,
+		"action": "placed",
+		"name": "didi_house",
+		"to_rank": 16,
+		"from_rank": null,
+		"above": "godtier_never_clear",
+		"below": "rainbow_didi"
 	}
 ]
